@@ -1,5 +1,5 @@
 This was my first attempt at doing waves before we switched to Sho’s new system.
-The water shader and floating setup were already made by Sho — I just tried to make the water react a bit more to what the boat was doing.
+The water shader and floating setup were already made by Sho. I just tried to make the water react a bit more to what the boat was doing.
 
 What I wanted was a small ripple or bump to appear right where the boat hit the water, instead of only having the big global waves the shader already had. So I added a few extra values to the water script and shader for “ripple centers” and timers. The shader would lift the water slightly at those spots and then fade it out.
 
