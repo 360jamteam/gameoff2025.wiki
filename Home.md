@@ -1,1 +1,1 @@
-Welcome to our Wiki Page where we explains our attempts before the big finish!
+Welcome to our Wiki Page where we explain our attempts before the big finish!
